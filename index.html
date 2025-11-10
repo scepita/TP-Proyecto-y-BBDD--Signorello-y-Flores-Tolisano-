@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="AppHeader">
+        <h1>Lista</h1>
+        <p>Tomar asistencia por materia</p>
+    </header>
+
+    <main class="MainContainer">
+        
+        <section id="AttendancePanel" class="ControlModule">
+            <h2>Lista de asistencia por materia</h2>
+
+            <div class="SelectorGroup">
+                <div>
+                    <label for="ClassSelector">Seleccionar curso:</label>
+                    <select id="ClassSelector">
+                        <option value=""> Seleccione un curso</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="SubjectSelector">Seleccionar una materia:</label>
+                    <select id="SubjectSelector" disabled>
+                        <option value="">Seleccione un curso primero</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div id="StudentListContainer" class="StudentList">
+                <p>Selecciona un curso y una materia para cargar la lista de alumnos</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="NewStudentPanel" class="ControlModule">
+            <h2>Agregar un alumno nuevo</h2>
+
+            <form id="NewStudentForm" class="FormLayout">
+                <div class="FormBlock">
+                    <label for="NewNameInput">Nombre:</label>
+                    <input type="text" id="NewNameInput" required>
+                </div>
+                
+                <div class="FormBlock">
+                    <label for="NewLastNameInput">Apellido:</label>
+                    <input type="text" id="NewLastNameInput" required>
+                </div>
+                
+                <div class="FormBlock">
+                    <label for="NewStudentClassSelector">Asignar curso:</label>
+                    <select id="NewStudentClassSelector" required>
+                        <option value="">Seleccionar curso</option>
+                    </select>
+                </div>
+                
+                <button type="submit" id="AddStudentButton" class="ActionBtn primary">Agregar alumno</button>
+                <p id="ResponseMsg"></p>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="RecordManagementPanel" class="ControlModule">
+            <h2>Historial</h2>
+            <div class="SelectorGroup">
+                <div>
+                    <label for="FilterStart">Fecha inicio:</label>
+                    <input type="date" id="FilterStart">
+                </div>
+                <div>
+                    <label for="FilterEnd">Fecha final:</label>
+                    <input type="date" id="FilterEnd">
+                </div>
+                <button id="ApplyFilterButton" class="ActionBtn secondary">Filtrar historial</button>
+            </div>
+
+            <div id="HistoryTableWrapper" class="RecordTableWrapper">
+                <p>Ingrese un rango de fechas para ver los registros...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

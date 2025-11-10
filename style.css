@@ -1,0 +1,181 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #111;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+.AppHeader {
+    background: linear-gradient(90deg, #000000, #1f1f1f);
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0;
+    border-bottom: 3px solid #0d6efd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.AppHeader p {
+    color: #bcbcbc;
+    margin-top: 6px;
+    font-weight: 300;
+}
+
+/* Contenedor principal */
+.MainContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+h2 {
+    color: #000;
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    width: 70%;
+    background-color: #1f1f1f;
+    border-radius: 2px;
+    margin: 25px 0;
+}
+
+/* Selectores */
+.SelectorGroup {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.SelectorGroup select,
+.SelectorGroup input[type="date"] {
+    padding: 12px 16px;
+    border: 2px solid #222;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    color: #000;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.SelectorGroup select:focus,
+.SelectorGroup input[type="date"]:focus {
+    border-color: #0d6efd;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.4);
+}
+
+/* Botones de acción */
+.ActionBtn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.ActionBtn.primary {
+    background: linear-gradient(90deg, #0d6efd, #007bff);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.4);
+}
+
+.ActionBtn.secondary {
+    background: linear-gradient(90deg, #20c997, #17a589);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(32, 201, 151, 0.4);
+}
+
+.ActionBtn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* Tablas */
+.AttendanceTable,
+.RecordTable {
+    width: 90%;
+    max-width: 1000px;
+    border-collapse: collapse;
+    margin: 40px auto;
+    background-color: #1c1c1c;
+    color: #f5f5f5;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.AttendanceTable th,
+.AttendanceTable td,
+.RecordTable th,
+.RecordTable td {
+    border: 1px solid #333;
+    padding: 14px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.AttendanceTable th {
+    background-color: #0d6efd;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+/* Botones de estado */
+.StatusButton {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.StatusButton:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
+[data-status="P"],
+[data-status="A"],
+[data-status="T"],
+[data-status="RA"],
+[data-status="AP"] {
+    background-color: #444;
+}
+
+/* Acciones de registros */
+.RecordActions button {
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.EditBtn {
+    background: #ffc107;
+    color: #212529;
+}
+
+.DeleteBtn {
+    background: #dc3545;
+    color: #fff;
+}
+
+.RecordActions button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
